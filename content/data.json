@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastModified": "2026-12-13T17:35:01.807Z"
+    "lastModified": "2026-12-18T22:46:23.909Z"
   },
   "content": [
     [
@@ -8,6 +8,12 @@
       "<p><span>Part of me </span></p>",
       "<p><span>will always be</span></p>",
       "<p><span>Living by the sea </span></p>",
+      "<p class=\"lineBreak\"><span></span></p>"
+    ],
+    [
+      "<p class=\"lineBreak\"><span></span></p>",
+      "<p><span>They hate me because they ain't me</span></p>",
+      "<p><span>Of course they'd also hate me if they were me</span></p>",
       "<p class=\"lineBreak\"><span></span></p>"
     ],
     [
@@ -3262,5 +3268,5 @@
       "<p class=\"lineBreak\"><span></span></p>"
     ]
   ],
-  "lastSyncedAt": "2026-12-14T00:46:49.966Z"
+  "lastSyncedAt": "2026-12-18T23:38:05.235Z"
 }
