@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastModified": "2026-12-20T15:09:34.982Z"
+    "lastModified": "2026-12-28T16:29:12.335Z"
   },
   "content": [
     [
@@ -14,6 +14,27 @@
       "<p class=\"lineBreak\"><span></span></p>",
       "<p><span>They hate me because they ain't me</span></p>",
       "<p><span>Of course they'd also hate me if they were me</span></p>",
+      "<p class=\"lineBreak\"><span></span></p>"
+    ],
+    [
+      "<p class=\"lineBreak\"><span></span></p>",
+      "<p><span>We're the end of the party people</span></p>",
+      "<p><span>Making sure everyone goes home </span></p>",
+      "<p><span>And the smart ones never came</span></p>",
+      "<p><span>Tomorrow we'll start again</span></p>",
+      "<p><span>Our work is never done</span></p>",
+      "<p><span>We're not doing this for fun</span></p>",
+      "<p class=\"lineBreak\"><span></span></p>"
+    ],
+    [
+      "<p class=\"lineBreak\"><span></span></p>",
+      "<p><span>You never knew me</span></p>",
+      "<p><span>You only thought you did</span></p>",
+      "<p><span>I never knew me</span></p>",
+      "<p><span>I never thought I did</span></p>",
+      "<p><span>I'm not finished yet</span></p>",
+      "<p><span>And if I'm not finished then</span></p>",
+      "<p><span>I won't be done until I'm dead</span></p>",
       "<p class=\"lineBreak\"><span></span></p>"
     ],
     [
@@ -3283,5 +3304,5 @@
       "<p class=\"lineBreak\"><span></span></p>"
     ]
   ],
-  "lastSyncedAt": "2026-12-20T19:16:12.974Z"
+  "lastSyncedAt": "2026-12-28T18:56:22.804Z"
 }
