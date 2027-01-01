@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastModified": "2026-12-28T16:29:12.335Z"
+    "lastModified": "2027-01-01T21:34:28.087Z"
   },
   "content": [
     [
@@ -24,6 +24,21 @@
       "<p><span>Tomorrow we'll start again</span></p>",
       "<p><span>Our work is never done</span></p>",
       "<p><span>We're not doing this for fun</span></p>",
+      "<p class=\"lineBreak\"><span></span></p>"
+    ],
+    [
+      "<p class=\"lineBreak\"><span></span></p>",
+      "<p><span>I could write a million songs about women</span></p>",
+      "<p><span>That are really about drugs</span></p>",
+      "<p><span>Everyone's doing it, so why not me</span></p>",
+      "<p><span>It's all the same</span></p>",
+      "<p><span>The highs, the pain</span></p>",
+      "<p><span>Exhausted again</span></p>",
+      "<p class=\"lineBreak\"><span></span></p>"
+    ],
+    [
+      "<p class=\"lineBreak\"><span></span></p>",
+      "<p><span>Sad songs you can dance to</span></p>",
       "<p class=\"lineBreak\"><span></span></p>"
     ],
     [
@@ -3304,5 +3319,5 @@
       "<p class=\"lineBreak\"><span></span></p>"
     ]
   ],
-  "lastSyncedAt": "2026-12-28T18:56:22.804Z"
+  "lastSyncedAt": "2027-01-01T22:40:47.374Z"
 }
